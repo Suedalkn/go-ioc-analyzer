@@ -1,0 +1,28 @@
+# API keys - ASLA commit etmeyin
+.env
+
+# Çıktı dosyaları
+ioc_daily.xlsx
+*.xlsx
+ioc_daily.csv
+*.csv
+
+# Loglar
+ioc_daily_log.txt
+*.log
+
+# Derlenmiş binary
+*.exe
+ıocanaliz
+iocanaliz
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+IOC_TOOL_AKIS_SEMASI.md
+main.go
+main_test.go
