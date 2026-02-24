@@ -97,4 +97,4 @@ Sütunlar ve Anlamları:
 - **`vt_link`** : Tabloda en sonda yer alan, tıklandığında sizi o virüsün detaylı analiz ve davranış haritasına (VirusTotal profiline) yönlendiren hızlı bağlantı linkidir. 
 
 ---
-_Geliştirici: Sueda Nur Alkan - Güvenli taramalar dileriz 🛡️_
+_Geliştirici: github:Suedalkn - Güvenli taramalar dileriz 🛡️_
